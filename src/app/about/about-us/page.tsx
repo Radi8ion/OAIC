@@ -126,7 +126,7 @@ export default function AboutUsPage() {
             <div className="surface p-5 md:p-6">
               <span className="eyebrow">Host institution</span>
               <h3 className="mt-2 text-xl font-semibold">Siksha &apos;O&apos; Anusandhan</h3>
-              <p className="mt-1 text-sm text-gray-500">Deemed to be University · Bhubaneswar, Odisha</p>
+              <p className="mt-1 text-sm text-gray-500">Deemed to be University in Bhubaneswar, Odisha</p>
               <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
                 <div>
                   <dt className="text-xs text-gray-500">NAAC</dt>

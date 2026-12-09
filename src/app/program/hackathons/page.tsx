@@ -16,7 +16,7 @@ const navPartners = [
 export const metadata: Metadata = {
   title: 'Odisha AI Hackathon 2026 | Innovate for Odisha, Build for the Future',
   description:
-    'Odisha AI Hackathon 2026 — Applications of AI. Regional rounds across Odisha, culminating at SOA University, Bhubaneswar on 20th December 2026.',
+    'Odisha AI Hackathon 2026: Applications of AI. Regional rounds across Odisha culminate at SOA University, Bhubaneswar, on December 20, 2026.',
 };
 
 export default function HackathonsPage() {
@@ -86,6 +86,10 @@ export default function HackathonsPage() {
                 Explore themes
               </a>
             </div>
+            <p className="sub" style={{ marginTop: '16px', fontSize: '14px' }}>
+              <strong>Startup exhibition registration:</strong>{' '}
+              <a href="tel:+919438342410">Call 9438342410</a>
+            </p>
           </div>
 
           <aside className="hero-card">
@@ -164,21 +168,25 @@ export default function HackathonsPage() {
             <div className="region">
               <h3>North Odisha</h3>
               <div className="node">Maharaja Sriram Chandra Bhanja Deo University, Baripada</div>
+              <p className="step-date">Regional Hackathon: 5 Dec 2026</p>
               <p>Angul, Keonjhar, Balasore, Bhadrak, Mayurbhanj &amp; Dhenkanal.</p>
             </div>
             <div className="region">
               <h3>Western Odisha</h3>
               <div className="node">NIT, Rourkela</div>
+              <p className="step-date">Regional Hackathon: 30 Nov 2026</p>
               <p>Balangir, Subarnapur, Sambalpur, Bargarh, Boudh, Deogarh, Jharsuguda &amp; Sundargarh.</p>
             </div>
             <div className="region">
               <h3>Central Odisha</h3>
               <div className="node">SOA, Bhubaneswar</div>
+              <p className="step-date">Regional Hackathon: 30 Nov 2026</p>
               <p>Cuttack, Jagatsinghpur, Jajpur, Kendrapara, Khordha, Nayagarh &amp; Puri.</p>
             </div>
             <div className="region">
               <h3>Southern Odisha</h3>
               <div className="node">NIST University, Berhampur</div>
+              <p className="step-date">Regional Hackathon: 23 Nov 2026</p>
               <p>Gajapati, Ganjam, Kalahandi, Kandhamal, Koraput, Malkangiri, Nabarangpur, Nuapada &amp; Rayagada.</p>
             </div>
           </div>
@@ -238,6 +246,7 @@ export default function HackathonsPage() {
             <div className="step">
               <div className="num">1</div>
               <h3>Apply Online</h3>
+              <p className="step-date">Deadline: 20 Nov in the South and 25 Nov in other regions</p>
               <p>Submit your application via the official Google Form.</p>
             </div>
             <div className="step">
@@ -248,7 +257,7 @@ export default function HackathonsPage() {
             <div className="step step-highlight">
               <div className="num num-highlight">3</div>
               <h3>Regional Selection</h3>
-              <p className="step-date">Around 20th Nov 2026</p>
+              <p className="step-date">22 Nov in the South and 27 Nov in other regions</p>
               <p>Regional screening and evaluation at your nodal centre.</p>
             </div>
             <div className="step">
@@ -326,6 +335,15 @@ export default function HackathonsPage() {
                 <Video className="req-icon" aria-hidden />
                 <span><strong>3-minute video:</strong> a demo or pitch of your AI solution</span>
               </li>
+              <li>
+                <span><strong>Apply by:</strong> November 20, 2026, in the South and November 25, 2026, in other regions</span>
+              </li>
+              <li>
+                <span><strong>Acceptance notification:</strong> November 22, 2026, in the South and November 27, 2026, in other regions</span>
+              </li>
+              <li>
+                <span><strong>Camera-ready submission:</strong> by November 30, 2026</span>
+              </li>
             </ul>
             <div className="template-download">
               <div>
@@ -356,9 +374,9 @@ export default function HackathonsPage() {
       <div className="hackathon-footer-strip">
         <div className="hackathon-container foot">
           <div>
-            <strong style={{ color: 'var(--ink)' }}>Odisha AI Hackathon 2026</strong> · Innovate for Odisha and Build for the Future
+            <strong style={{ color: 'var(--ink)' }}>Odisha AI Hackathon 2026:</strong> Innovate for Odisha and Build for the Future
           </div>
-          <div>Finale · 20th December 2026 · SOA University, Bhubaneswar</div>
+          <div>Finale: December 20, 2026, at SOA University, Bhubaneswar</div>
         </div>
       </div>
     </div>

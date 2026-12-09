@@ -54,8 +54,8 @@ function SessionBody({ session }: { session: ProgramSession }) {
       {session.subtitle && <p className="mt-0.5 text-sm text-gray-500">{session.subtitle}</p>}
       {session.people && (
         <ul className="mt-2 space-y-1">
-          {session.people.map((p) => (
-            <li key={p} className="text-sm leading-snug text-gray-700 md:text-[15px]">
+          {session.people.map((p, index) => (
+            <li key={`${p}-${index}`} className="text-sm leading-snug text-gray-700 md:text-[15px]">
               {p}
             </li>
           ))}
