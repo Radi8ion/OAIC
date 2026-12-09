@@ -2,10 +2,15 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const EDAS_URL = 'https://edas.info/login.php?rurl=aHR0cHM6Ly9lZGFzLmluZm8vTjM1MzYxP2M9MzUzNjE%3D';
+const AUTHOR_REGISTRATION_URL = '/registration/fees#author-registration';
 
 const items = [
-  { text: 'Call for Posters: present your ongoing research at OAIC 2026', href: '/authors/call-for-posters' },
-  { text: 'Poster abstract submission deadline: 25th November 2026', href: '/authors/call-for-posters' },
+  { text: 'Camera-ready submission via EDAS is open until December 2.', href: EDAS_URL, external: true },
+  { text: 'Author registration closes December 2.', href: AUTHOR_REGISTRATION_URL },
+  { text: 'Special student participation offer. View details.', href: '/registration/fees#student-participation' },
+  { text: 'Startup exhibition registration. Call 9438342410.', href: 'tel:+919438342410' },
+  { text: 'Call for posters: Present your ongoing research at OAIC 2026.', href: '/authors/call-for-posters' },
+  { text: 'Poster abstract submission deadline: November 25, 2026.', href: '/authors/call-for-posters' },
   { text: 'Submit posters through the EDAS portal', href: EDAS_URL, external: true },
 ];
 
@@ -24,7 +29,6 @@ function Sequence({ hidden }: { hidden?: boolean }) {
             >
               {item.text}
             </Link>
-            <span className="h-1 w-1 rounded-full bg-white/40" aria-hidden />
           </li>
         )),
       )}

@@ -46,67 +46,93 @@ export const programDays: ProgramDay[] = [
     weekday: 'Friday',
     title: 'Workshops & Tutorials',
     summary: 'AI/ML workshops for students, AI tutorials for faculty and a Quantum Science & Computing workshop.',
+    venue: 'SOA Campus-I',
     slots: [
       { time: '8:30 – 9:30 AM', sessions: [{ title: 'Registration', kind: 'registration' }] },
+      { time: '9:30 – 10:00 AM', sessions: [{ title: 'Inaugural Address', kind: 'ceremony' }] },
       {
-        time: '9:30 – 10:00 AM',
-        sessions: [{ title: 'Workshop Inaugural Address, Highlight OAIC Missions', kind: 'ceremony' }],
-      },
-      { time: '10:00 – 10:30 AM', sessions: [{ title: 'Networking Tea', kind: 'break' }] },
-      {
-        time: '10:30 AM – 1:00 PM',
-        note: 'Two sessions: 10:30 AM – 12:00 PM and 12:00 – 1:00 PM',
+        time: '10:00 – 11:30 AM',
         sessions: [
           {
-            title: 'AI/ML Workshop for Students',
+            title: 'Data, Policy and Innovation Centre',
             kind: 'workshop',
             accent: 'student',
-            subtitle: 'Resource person',
-            people: ['Google'],
+            subtitle: 'AI/ML Workshop for Students / Startup / Entrepreneurs',
+            people: ['Yashaswi Mohanty, Senior Data Scientist & Team'],
           },
           {
-            title: 'AI Tutorial for Faculty',
+            title: 'AI Research, Funding Opportunities, Industry Collaboration',
             kind: 'workshop',
             accent: 'faculty',
-            subtitle: 'Resource person',
-            people: ['Sarvam AI / Mayukh Pal / DPIC'],
+            subtitle: 'AI Tutorial for Faculty & Scholars (10:00 AM – 1:00 PM)',
+            people: [
+              'Chita R. Das, Penn State University',
+              'Biswashis Gantayet, Business Head, Sovereign AI, HCL Tech',
+              'Abani Patra, Tufts University, Massachusetts',
+            ],
           },
           {
-            title: 'Quantum Workshop',
+            title: 'Quantum Computing Fundamental to Future',
             kind: 'workshop',
             accent: 'quantum',
+            subtitle: 'Quantum Computing Workshop',
             people: [
-              'Ritajit Majumder, IBM',
-              'Prasant Panigrahi, Gyanaranjan Sahoo, CQST SOA',
-              'Biswajit Mohanty, IIIT Bhubaneswar',
+              'Prof. Prasant Panigrahi, CQST, SOA University',
+              'Biswajit Pradhan, IIIT Bhubaneswar',
+              'Anita Pahi, QNu',
             ],
           },
         ],
       },
-      { time: '1:00 – 2:00 PM', sessions: [{ title: 'Lunch Break', kind: 'break' }] },
       {
-        time: '2:30 – 4:30 PM',
+        time: '11:30 AM – 1:00 PM',
         sessions: [
           {
-            title: 'AI/ML Workshop for Students',
+            title: 'AI/ML Workshop for Students / Startup / Entrepreneurs',
             kind: 'workshop',
             accent: 'student',
             subtitle: 'Resource person',
             people: ['HCL Tech'],
           },
           {
-            title: 'AI Tutorial for Faculty',
+            title: 'AI Research, Funding Opportunities, Industry Collaboration (continued)',
+            kind: 'workshop',
+            accent: 'faculty',
+            subtitle: 'AI Tutorial for Faculty & Scholars',
+          },
+          {
+            title: 'Quantum Computing: From Qubits to Algorithms',
+            kind: 'workshop',
+            accent: 'quantum',
+            subtitle: 'Quantum Computing Workshop',
+            people: ['Ritajit Majumder, IBM'],
+          },
+        ],
+      },
+      { time: '1:00 – 2:00 PM', sessions: [{ title: 'Lunch Break', kind: 'break' }] },
+      {
+        time: '2:00 – 4:30 PM',
+        sessions: [
+          {
+            title: 'AI/ML Workshop for Students / Startup / Entrepreneurs',
+            kind: 'workshop',
+            accent: 'student',
+            subtitle: 'Resource person',
+            people: ['Ajitesh Kumar, Google Inc.'],
+          },
+          {
+            title: 'AI Tutorial for Faculty & Scholars',
             kind: 'workshop',
             accent: 'faculty',
             people: ['Dr. Abhishek Appaji, CEO, A-Collective, SMIEEE'],
           },
           {
-            title: 'Quantum Workshop',
+            title: 'Hardware Acceleration of Code-Based Post-Quantum Cryptography (PQC)',
             kind: 'workshop',
             accent: 'quantum',
-            subtitle: 'Post-Quantum Cryptography',
+            subtitle: 'Quantum Computing Workshop',
             people: [
-              'Prof. Swagata Mandal, Jalpaiguri Government Engineering College',
+              'Prof. Swagata Mandal, Jalpaiguri Govt. Engineering College',
               'Dr. Suman Sau, ITER, SOA University',
             ],
           },
@@ -121,15 +147,16 @@ export const programDays: ProgramDay[] = [
     month: 'Dec 2026',
     weekday: 'Saturday',
     title: 'Keynotes, Panels & Cultural Evening',
-    summary: 'Plenary keynote, panels on AI and Quantum, technical tracks, posters and the inaugural cultural evening.',
+    summary: 'Keynotes, panels on AI and Quantum, technical tracks, poster sessions and the inaugural cultural evening.',
     venue: 'SOA Campus-II',
     slots: [
-      { time: '9:00 – 10:00 AM', sessions: [{ title: 'Registration & Networking Tea', kind: 'registration' }] },
+      { time: '9:00 – 9:45 AM', sessions: [{ title: 'Registration & Networking Tea', kind: 'registration' }] },
+      { time: '9:45 – 10:00 AM', sessions: [{ title: 'Opening Remarks', kind: 'ceremony' }] },
       {
         time: '10:00 – 10:45 AM',
         sessions: [
           {
-            title: 'Plenary Keynote',
+            title: 'Keynote 1',
             kind: 'keynote',
             people: ['B. Ravindran, Robert Bosch Centre for Data Science and AI, IIT Madras'],
           },
@@ -139,9 +166,10 @@ export const programDays: ProgramDay[] = [
         time: '10:45 – 11:45 AM',
         sessions: [
           {
-            title: 'Panel: AI and Quantum in Odisha: Current Scenario and Future Direction',
+            title: 'Panel 1: AI and Quantum in Odisha: Current State and Future Directions',
             kind: 'panel',
-            people: ['Prof. Ajaya Mohanty'],
+            subtitle: 'Moderators',
+            people: ['Ajaya Mohanty, Deloitte, USA', 'Prof. Prasanta K. Panigrahi, Director, CQST, SOA'],
           },
         ],
       },
@@ -151,11 +179,13 @@ export const programDays: ProgramDay[] = [
           {
             title: 'Technical Tracks 1 – 6',
             kind: 'track',
-            subtitle: 'Onsite: 2 · Virtual: 4',
+            subtitle: '2 onsite and 4 virtual',
           },
-          { title: 'Poster Presentation', kind: 'track' },
+          { title: 'Poster Presentation Session I', kind: 'track' },
+          { title: 'Inauguration of AI Startup Exhibition and Hackathon Finalists', kind: 'ceremony' },
         ],
       },
+      { time: 'Lunch', sessions: [{ title: 'Lunch Break', kind: 'break' }] },
       {
         time: '2:30 – 3:15 PM',
         sessions: [
@@ -170,9 +200,10 @@ export const programDays: ProgramDay[] = [
         time: '3:15 – 4:15 PM',
         sessions: [
           {
-            title: 'Panel: AI Research in Academia, Opportunities and Challenges in AI Research',
+            title: 'Panel 2: Opportunities and Challenges in AI Research',
             kind: 'panel',
-            subtitle: 'Focused panel for PhD scholars and students',
+            subtitle: 'Focused panel for students and scholars',
+            people: ['Moderator: Abani Patra, Tufts University'],
           },
         ],
       },
@@ -187,7 +218,20 @@ export const programDays: ProgramDay[] = [
           },
         ],
       },
-      { time: '5:15 – 6:15 PM', sessions: [{ title: 'Inaugural and Cultural Evening', kind: 'social' }] },
+      {
+        time: '5:00 – 5:40 PM',
+        sessions: [{ title: 'Poster Presentation Session II (Judging Session)', kind: 'track' }],
+      },
+      {
+        time: '5:40 – 6:30 PM',
+        sessions: [
+          {
+            title: 'Inaugural and Cultural Evening',
+            kind: 'social',
+            people: ['Dr. Mukesh Mahaling, Minister, E&IT, Odisha'],
+          },
+        ],
+      },
     ],
   },
   {
@@ -197,7 +241,7 @@ export const programDays: ProgramDay[] = [
     month: 'Dec 2026',
     weekday: 'Sunday',
     title: 'Startups, Hackathon & Valedictory',
-    summary: 'Keynotes, AI & Cybersecurity and AI for Startup panels, hackathon finals, startup exhibition and valedictory.',
+    summary: 'Keynotes, AI & Cybersecurity and AI for Startups panels, hackathon finals, startup exhibition, the Odisha AI Policy session and valedictory.',
     venue: 'SOA Campus-II',
     slots: [
       { time: '9:00 – 9:30 AM', sessions: [{ title: 'Registration', kind: 'registration' }] },
@@ -207,7 +251,7 @@ export const programDays: ProgramDay[] = [
           {
             title: 'Keynote 3',
             kind: 'keynote',
-            people: ['Sanghamitra Bandyopadhyay, Professor and Former Director, Indian Statistical Institute, West Bengal'],
+            people: ['Sanghamitra Bandyopadhyay, Professor and Former Director, Indian Statistical Institute, Kolkata'],
           },
         ],
       },
@@ -215,19 +259,32 @@ export const programDays: ProgramDay[] = [
         time: '10:15 – 11:00 AM',
         sessions: [
           {
-            title: 'Panel: AI and Cybersecurity',
+            title: 'Panel 3: AI and Cybersecurity for 5G/6G',
             kind: 'panel',
-            people: ['Dr. Debabrata Nayak, PwC'],
+            people: ['Dr. Debabrata Nayak, PwC', 'Prof. Ashutosh Dutta, John Hopkins University'],
           },
         ],
       },
       {
         time: '11:00 AM – 12:00 PM',
-        sessions: [{ title: 'Inauguration of Hackathon Finalists and AI Startup Exhibition', kind: 'ceremony' }],
+        sessions: [
+          {
+            title: 'Industry Sessions',
+            kind: 'talk',
+            people: ['HCL-Tech', 'Mayukha Pal, ABB'],
+          },
+        ],
       },
       {
         time: '12:00 – 1:00 PM',
-        sessions: [{ title: 'Invited Talks 3, 4, 5', kind: 'talk', subtitle: 'Speakers to be announced' }],
+        sessions: [
+          {
+            title: 'Invited Talks (Tentative)',
+            kind: 'talk',
+            subtitle: 'Up to 3 talks',
+            people: ['Ujjawal Maulik, Jadavpur University', 'To be announced', 'To be announced'],
+          },
+        ],
       },
       { time: 'Lunch', sessions: [{ title: 'Lunch Break', kind: 'break' }] },
       {
@@ -242,7 +299,13 @@ export const programDays: ProgramDay[] = [
       },
       {
         time: '2:45 – 3:30 PM',
-        sessions: [{ title: 'Panel: AI for Startups: Challenges and Way Forward', kind: 'panel' }],
+        sessions: [
+          {
+            title: 'Panel: AI for Startups: Challenges and Way Forward',
+            kind: 'panel',
+            people: ['Moderator: Lopa Mishra Jena, CEO, AIC-SOA'],
+          },
+        ],
       },
       {
         time: '3:30 – 5:00 PM',
@@ -251,7 +314,17 @@ export const programDays: ProgramDay[] = [
           { title: 'Hackathon and Startup Evaluation', kind: 'track' },
         ],
       },
-      { time: '5:15 PM', sessions: [{ title: 'Valedictory Ceremony', kind: 'ceremony' }] },
+      {
+        time: '5:00 PM',
+        sessions: [
+          {
+            title: 'Special Session: Odisha AI Policy',
+            kind: 'talk',
+            people: ['Shri Vishal Kumar Dev, IAS, E&IT, Govt. of Odisha'],
+          },
+        ],
+      },
+      { time: '5:20 PM', sessions: [{ title: 'Valedictory Ceremony: Awards and Closing Remarks', kind: 'ceremony' }] },
     ],
   },
 ];

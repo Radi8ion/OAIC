@@ -130,18 +130,131 @@ function CameraReady() {
     <Panel>
       <p className="leading-relaxed text-gray-700 md:text-lg">
         After acceptance, authors must prepare and submit the camera-ready version by{' '}
-        <strong className="text-primary-950">25th November 2026</strong>.
+        <strong className="text-primary-950">2 December 2026</strong>.
       </p>
-      <CheckList
-        items={[
-          'Address all reviewer comments in the final version.',
-          'Include author names and affiliations (no longer anonymized).',
-          'Add an acknowledgements section if applicable.',
-          'Ensure the PDF is IEEE Xplore compliant (use IEEE PDF eXpress).',
-          'Submit the signed IEEE Copyright Form.',
-          'Upload all materials through the submission system by the deadline.',
-        ]}
-      />
+      <div>
+        <h2 className="font-sans text-xl font-semibold text-primary-950">
+          OAIC 2026 – Camera-Ready Submission Guidelines
+        </h2>
+        <h3 className="mt-2 font-sans text-base font-semibold text-brand-700">Important Instructions for Authors</h3>
+        <p className="mt-2 leading-relaxed text-gray-700">
+          Authors of accepted papers are requested to prepare and submit their camera-ready manuscripts in accordance
+          with the following instructions.
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-sans text-lg font-semibold text-primary-950">1. Manuscript Formatting and Page Margins</h3>
+        <p className="mt-2 text-gray-700">Authors must strictly adhere to the prescribed page margin settings.</p>
+        <div className="mt-4 grid grid-cols-1 gap-5 md:grid-cols-2">
+          {[
+            {
+              title: 'A. A4 Paper (Centimetres)',
+              rows: [
+                ['Left', '1.3 cm'],
+                ['Right', '1.3 cm'],
+                ['Top (First Page)', '1.9 cm'],
+                ['Top (Other Pages)', '1.9 cm'],
+                ['Bottom', '4.3 cm'],
+              ],
+            },
+            {
+              title: 'B. US Letter Paper (Inches)',
+              rows: [
+                ['Left', '0.625 inches'],
+                ['Right', '0.625 inches'],
+                ['Top (First Page)', '0.75 inches'],
+                ['Top (Other Pages)', '0.75 inches'],
+                ['Bottom', '1.0 inch'],
+              ],
+            },
+          ].map(({ title, rows }) => (
+            <div key={title}>
+              <h4 className="mb-2 font-semibold text-primary-950">{title}</h4>
+              <div className="surface overflow-x-auto">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-gray-50 text-primary-950">
+                    <tr>
+                      <th className="px-4 py-2 font-semibold">Margin</th>
+                      <th className="px-4 py-2 font-semibold">Required Setting</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-200">
+                    {rows.map(([margin, setting]) => (
+                      <tr key={margin}>
+                        <td className="px-4 py-2 text-gray-700">{margin}</td>
+                        <td className="px-4 py-2 font-semibold text-primary-950">{setting}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="mt-4 text-sm italic text-gray-600">
+          PDF conversion tools may occasionally introduce minor variations in page margins. Authors are advised to
+          maintain an appropriate safety allowance (approximately 0.1 cm) wherever applicable to avoid unintended
+          formatting issues and possible PDF compliance rejection.
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-sans text-lg font-semibold text-primary-950">2. Manuscript Footer</h3>
+        <p className="mt-2 leading-relaxed text-gray-700">
+          Remove the placeholder text “XXX–XXXX-$” from the manuscript footer before submitting the camera-ready
+          version.
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-sans text-lg font-semibold text-primary-950">3. Response to Reviewer Comments</h3>
+        <p className="mt-2 leading-relaxed text-gray-700">
+          Upload a separate document containing point-by-point responses to the reviewers&apos; comments, clearly
+          indicating how the suggested revisions have been addressed in the revised manuscript.
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-sans text-lg font-semibold text-primary-950">4. IEEE Copyright Form</h3>
+        <p className="mt-2 leading-relaxed text-gray-700">
+          The IEEE Electronic Copyright Form (eCF) must be completed and submitted at a later stage, upon notification
+          and instructions from the Conference Organizing Committee.
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-sans text-lg font-semibold text-primary-950">5. No-Show Policy</h3>
+        <p className="mt-2 leading-relaxed text-gray-700">
+          Papers will be processed in accordance with the applicable IEEE no-show policy. Ensure that at least one
+          registered author presents the accepted paper at the conference. Non-presented papers may be subject to the
+          applicable IEEE publication and proceedings policies.
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-sans text-lg font-semibold text-primary-950">6. Final Submission</h3>
+        <p className="mb-3 mt-2 text-gray-700">Before uploading the camera-ready submission, ensure that:</p>
+        <CheckList
+          items={[
+            'The manuscript incorporates the necessary revisions based on reviewer comments.',
+            'The prescribed page margins and formatting requirements are followed.',
+            'The placeholder “XXX–XXXX-$” has been removed from the manuscript footer.',
+            'A separate Response to Reviewer Comments document is uploaded.',
+            'The final manuscript is converted into PDF and checked for formatting compliance.',
+            'Author names and affiliations are included, and acknowledgements are added if applicable.',
+          ]}
+        />
+        <p className="mt-4 leading-relaxed text-gray-700">
+          Validate the camera-ready manuscript through IEEE PDF eXpress using conference ID:{' '}
+          <strong className="font-semibold text-primary-950">72676X</strong>.
+        </p>
+      </div>
+
+      <div className="rounded-md border-l-4 border-brand-700 bg-gray-50 px-4 py-3 text-sm text-gray-800">
+        <strong>Important:</strong> Follow these instructions carefully. Non-compliance with the prescribed formatting
+        and submission requirements may affect the processing of papers for the conference proceedings.
+      </div>
     </Panel>
   );
 }

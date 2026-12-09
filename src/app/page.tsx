@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { ArrowRight, BrainCircuit, Landmark, Leaf, Radio, Scale, ShieldCheck } from 'lucide-react';
 import PastAware from '@/components/ui/PastAware';
 import HeroSection from '@/components/sections/HeroSection';
+import AnnouncementsCarousel from '@/components/sections/AnnouncementsCarousel';
 import { Button } from '@/components/ui/Button';
 import { importantDates } from '@/data/dates';
 
@@ -36,6 +37,9 @@ export default function HomePage() {
               OAIC 2026 Call for Papers announced
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
+          </div>
+          <div className="mt-5">
+            <AnnouncementsCarousel />
           </div>
         </div>
       </section>

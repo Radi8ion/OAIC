@@ -7,7 +7,7 @@ export default function WorkshopCard({ workshop }: Readonly<{ workshop: Workshop
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-gray-200 px-5 py-3 text-sm text-gray-600">
         <span className="font-medium text-brand-700">Workshop</span>
         <span className="inline-flex items-center gap-1.5">
-          <Clock className="h-4 w-4 shrink-0 text-gray-400" aria-hidden /> Day {workshop.day} · {workshop.time}
+          <Clock className="h-4 w-4 shrink-0 text-gray-400" aria-hidden /> Day {workshop.day}, {workshop.time}
         </span>
         <span className="inline-flex items-center gap-1.5">
           <MapPin className="h-4 w-4 shrink-0 text-gray-400" aria-hidden /> {workshop.room}

@@ -221,7 +221,7 @@ export const tracksData: Track[] = [
         title: 'AI for Governance, Disaster Management',
         topics: [
           'AI for disaster early warning, response, and recovery',
-          'Natural hazard monitoring — cyclones, floods, droughts, and earthquakes',
+          'Natural hazard monitoring, including cyclones, floods, droughts, and earthquakes',
           'Crisis informatics and situational awareness'
         ]
       },
